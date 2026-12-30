@@ -1,0 +1,8 @@
+# Thông tin VPN cá nhân: không bao giờ commit
+config.json
+password.dat
+*.log
+*.lock
+
+# Bộ cài phát hành qua GitHub Releases
+*.exe
